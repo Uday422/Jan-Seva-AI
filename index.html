@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Jan-Seva AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <button class="menu-close" type="button" aria-label="Close menu">&times;</button>
+        <h2>⚡ Jan-Seva AI</h2>
+
+        <nav aria-label="Main menu">
+            <a href="#" class="active"><span>🏠</span> Dashboard</a>
+            <a href="#complaints"><span>📝</span> Register Complaint</a>
+            <a href="#analysis"><span>🤖</span> AI Analysis</a>
+            <a href="#rootcause"><span>🔍</span> Root Cause</a>
+            <a href="#recommendations"><span>💡</span> AI Recommendations</a>
+            <a href="#repeatPanel"><span>📊</span> Analytics</a>
+        </nav>
+
+        <p class="sidebar-footer">Madhya Pradesh Government<br>Hackathon Prototype</p>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+            <div>
+                <h1>Smart Jan-Seva Dashboard</h1>
+                <p>AI-Powered Public Grievance Analytics</p>
+            </div>
+            <span class="admin">Admin Panel</span>
+        </header>
+
+        <section class="welcome">
+            <h2>Welcome to Smart Jan-Seva AI 👋</h2>
+            <p>Turning public complaints into preventive solutions.</p>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <p>Total Complaints</p>
+                <h2 id="total">1250</h2>
+            </div>
+
+            <div class="card">
+                <p>Resolved Complaints</p>
+                <h2 id="resolved">920</h2>
+            </div>
+
+            <div class="card">
+                <p>Pending Complaints</p>
+                <h2 id="pending">330</h2>
+            </div>
+
+            <div class="card">
+                <p>Repeated Issues</p>
+                <h2 id="repeated">85</h2>
+            </div>
+        </section>
+
+        <section class="panel" id="complaints">
+            <h2>Register a Public Complaint</h2>
+
+            <form id="complaintForm">
+                <input type="text" id="name"
+                    placeholder="Citizen Name" required>
+
+                <select id="department" required>
+                    <option value="">Select Department</option>
+                    <option>Electricity</option>
+                    <option>Water Supply</option>
+                    <option>Road Department</option>
+                    <option>Health Department</option>
+                    <option>Municipal Corporation</option>
+                </select>
+
+                <textarea id="description"
+                    placeholder="Describe your complaint..."
+                    required></textarea>
+
+                <button type="submit">Analyze Complaint with AI</button>
+            </form>
+        </section>
+
+        <section class="panel" id="analysis">
+            <h2>AI Complaint Analysis</h2>
+            <div id="result">
+                <p>Complaint analysis will appear here.</p>
+            </div>
+        </section>
+
+       <section class="panel" id="rootcause">
+    <h2>Root Cause Detection</h2>
+    <p>Root cause analysis will appear here after complaint submission.</p>
+</section>
+<!-- Department Analytics Chart -->
+<section class="panel">
+    <h2>📊 Department-wise Complaint Analytics</h2>
+    <canvas id="complaintChart"></canvas>
+</section>
+
+<!-- Complaint Status Chart -->
+<section class="panel">
+    <h2>📈 Complaint Status Analytics</h2>
+    <canvas id="statusChart"></canvas>
+</section>
+
+<!-- Repeated Complaint Detection -->
+<section class="panel" id="repeatPanel">
+    <h2>🔍 Repeated Complaint Detection</h2>
+
+    <div id="repeatedIssues">
+        <p>No repeated issues detected yet.</p>
+    </div>
+</section>  
+        <section class="panel" id="recommendations">
+            <h2>AI Recommendations</h2>
+            <p>Preventive recommendations will appear here after analysis.</p>
+        </section>
+
+        <footer>
+            Smart Jan-Seva AI | Hackathon Demonstration Prototype
+        </footer>
+
+    </main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="./1. script.js"></script>
+</body>0
+</html>
